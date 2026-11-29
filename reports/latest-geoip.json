@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1751,
-  "unique_cached_ips": 508,
-  "requests_used_today_utc": 0,
+  "unique_cached_ips": 509,
+  "requests_used_today_utc": 1,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -1241,8 +1241,8 @@
       "ips": [
         "170.114.46.6",
         "170.114.45.6",
-        "2407:30c0:181::6",
-        "2407:30c0:180::6"
+        "2407:30c0:180::6",
+        "2407:30c0:181::6"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -1734,8 +1734,8 @@
       "ips": [
         "172.67.213.58",
         "104.21.23.200",
-        "2606:4700:3036::ac43:d53a",
-        "2606:4700:3030::6815:17c8"
+        "2606:4700:3030::6815:17c8",
+        "2606:4700:3036::ac43:d53a"
       ],
       "region": "OTHER",
       "geoip": [
@@ -1767,8 +1767,8 @@
       "ips": [
         "172.67.213.58",
         "104.21.23.200",
-        "2606:4700:3036::ac43:d53a",
-        "2606:4700:3030::6815:17c8"
+        "2606:4700:3030::6815:17c8",
+        "2606:4700:3036::ac43:d53a"
       ],
       "region": "OTHER",
       "geoip": [
@@ -1828,8 +1828,8 @@
       "index": 130,
       "host": "in002.zestapp778.com",
       "ips": [
-        "172.67.213.58",
         "104.21.23.200",
+        "172.67.213.58",
         "2606:4700:3030::6815:17c8",
         "2606:4700:3036::ac43:d53a"
       ],
@@ -2131,10 +2131,10 @@
       "index": 149,
       "host": "n04.jinggai.online",
       "ips": [
-        "104.21.11.38",
         "172.67.165.32",
-        "2606:4700:3036::ac43:a520",
-        "2606:4700:3032::6815:b26"
+        "104.21.11.38",
+        "2606:4700:3032::6815:b26",
+        "2606:4700:3036::ac43:a520"
       ],
       "region": "OTHER",
       "geoip": [
@@ -3001,8 +3001,8 @@
       "ips": [
         "172.67.213.58",
         "104.21.23.200",
-        "2606:4700:3036::ac43:d53a",
-        "2606:4700:3030::6815:17c8"
+        "2606:4700:3030::6815:17c8",
+        "2606:4700:3036::ac43:d53a"
       ],
       "region": "OTHER",
       "geoip": [
@@ -3454,8 +3454,8 @@
       "ips": [
         "170.114.46.6",
         "170.114.45.6",
-        "2407:30c0:181::6",
-        "2407:30c0:180::6"
+        "2407:30c0:180::6",
+        "2407:30c0:181::6"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -4651,8 +4651,8 @@
       "ips": [
         "172.67.213.58",
         "104.21.23.200",
-        "2606:4700:3036::ac43:d53a",
-        "2606:4700:3030::6815:17c8"
+        "2606:4700:3030::6815:17c8",
+        "2606:4700:3036::ac43:d53a"
       ],
       "region": "OTHER",
       "geoip": [
@@ -4912,8 +4912,8 @@
       "ips": [
         "170.114.46.6",
         "170.114.45.6",
-        "2407:30c0:181::6",
-        "2407:30c0:180::6"
+        "2407:30c0:180::6",
+        "2407:30c0:181::6"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -5626,8 +5626,8 @@
       "ips": [
         "104.21.58.37",
         "172.67.199.126",
-        "2606:4700:3037::6815:3a25",
-        "2606:4700:3033::ac43:c77e"
+        "2606:4700:3033::ac43:c77e",
+        "2606:4700:3037::6815:3a25"
       ],
       "region": "OTHER",
       "geoip": [
@@ -5972,10 +5972,10 @@
       "index": 424,
       "host": "n04.jinggai.online",
       "ips": [
-        "104.21.11.38",
         "172.67.165.32",
-        "2606:4700:3036::ac43:a520",
-        "2606:4700:3032::6815:b26"
+        "104.21.11.38",
+        "2606:4700:3032::6815:b26",
+        "2606:4700:3036::ac43:a520"
       ],
       "region": "OTHER",
       "geoip": [
@@ -7430,8 +7430,8 @@
       "index": 532,
       "host": "in002.zestapp778.com",
       "ips": [
-        "172.67.213.58",
         "104.21.23.200",
+        "172.67.213.58",
         "2606:4700:3030::6815:17c8",
         "2606:4700:3036::ac43:d53a"
       ],
@@ -7790,7 +7790,7 @@
       "index": 554,
       "host": "us1.oh-node.com",
       "ips": [
-        "18.145.208.241"
+        "3.101.80.177"
       ],
       "region": "OTHER",
       "geoip": [
@@ -10231,8 +10231,8 @@
       "index": 737,
       "host": "in002.zestapp778.com",
       "ips": [
-        "172.67.213.58",
         "104.21.23.200",
+        "172.67.213.58",
         "2606:4700:3030::6815:17c8",
         "2606:4700:3036::ac43:d53a"
       ],
@@ -10264,8 +10264,8 @@
       "index": 738,
       "host": "in002.zestapp778.com",
       "ips": [
-        "172.67.213.58",
         "104.21.23.200",
+        "172.67.213.58",
         "2606:4700:3030::6815:17c8",
         "2606:4700:3036::ac43:d53a"
       ],
@@ -10726,8 +10726,8 @@
       "index": 766,
       "host": "www.speedtest.net",
       "ips": [
-        "104.17.148.22",
-        "104.17.147.22"
+        "104.17.147.22",
+        "104.17.148.22"
       ],
       "region": "OTHER",
       "geoip": [
@@ -10852,7 +10852,7 @@
       "index": 774,
       "host": "us1.oh-node.com",
       "ips": [
-        "18.145.208.241"
+        "3.101.80.177"
       ],
       "region": "OTHER",
       "geoip": [
@@ -10935,8 +10935,8 @@
       "ips": [
         "104.21.58.37",
         "172.67.199.126",
-        "2606:4700:3037::6815:3a25",
-        "2606:4700:3033::ac43:c77e"
+        "2606:4700:3033::ac43:c77e",
+        "2606:4700:3037::6815:3a25"
       ],
       "region": "OTHER",
       "geoip": [
@@ -11965,21 +11965,21 @@
       "index": 845,
       "host": "connect.wecantos.site",
       "ips": [
-        "168.222.43.53",
         "155.117.5.208",
+        "168.222.43.53",
         "178.83.45.226"
       ],
       "region": "UNKNOWN",
       "geoip": [
         {
-          "country": "Germany",
-          "country_code": "DE",
-          "city": "Limburg an der Lahn"
-        },
-        {
           "country": "France",
           "country_code": "FR",
           "city": "Gravelines"
+        },
+        {
+          "country": "Germany",
+          "country_code": "DE",
+          "city": "Limburg an der Lahn"
         },
         {
           "country": "Germany",
@@ -12037,21 +12037,21 @@
       "index": 849,
       "host": "connect.wecantos.site",
       "ips": [
-        "168.222.43.53",
         "155.117.5.208",
+        "168.222.43.53",
         "178.83.45.226"
       ],
       "region": "UNKNOWN",
       "geoip": [
         {
-          "country": "Germany",
-          "country_code": "DE",
-          "city": "Limburg an der Lahn"
-        },
-        {
           "country": "France",
           "country_code": "FR",
           "city": "Gravelines"
+        },
+        {
+          "country": "Germany",
+          "country_code": "DE",
+          "city": "Limburg an der Lahn"
         },
         {
           "country": "Germany",
@@ -13118,8 +13118,8 @@
       "index": 918,
       "host": "milo.rubinaz.xyz",
       "ips": [
-        "178.83.45.226",
         "168.222.43.53",
+        "178.83.45.226",
         "155.117.5.208"
       ],
       "region": "UNKNOWN",
@@ -14451,10 +14451,10 @@
       "index": 1015,
       "host": "n04.jinggai.online",
       "ips": [
-        "104.21.11.38",
         "172.67.165.32",
-        "2606:4700:3036::ac43:a520",
-        "2606:4700:3032::6815:b26"
+        "104.21.11.38",
+        "2606:4700:3032::6815:b26",
+        "2606:4700:3036::ac43:a520"
       ],
       "region": "OTHER",
       "geoip": [
@@ -14835,10 +14835,10 @@
       "index": 1039,
       "host": "n04.jinggai.online",
       "ips": [
-        "104.21.11.38",
         "172.67.165.32",
-        "2606:4700:3036::ac43:a520",
-        "2606:4700:3032::6815:b26"
+        "104.21.11.38",
+        "2606:4700:3032::6815:b26",
+        "2606:4700:3036::ac43:a520"
       ],
       "region": "OTHER",
       "geoip": [
@@ -15050,8 +15050,8 @@
       "ips": [
         "104.21.58.37",
         "172.67.199.126",
-        "2606:4700:3037::6815:3a25",
-        "2606:4700:3033::ac43:c77e"
+        "2606:4700:3033::ac43:c77e",
+        "2606:4700:3037::6815:3a25"
       ],
       "region": "OTHER",
       "geoip": [
@@ -16283,8 +16283,8 @@
       "ips": [
         "104.21.58.37",
         "172.67.199.126",
-        "2606:4700:3037::6815:3a25",
-        "2606:4700:3033::ac43:c77e"
+        "2606:4700:3033::ac43:c77e",
+        "2606:4700:3037::6815:3a25"
       ],
       "region": "OTHER",
       "geoip": [
@@ -16726,9 +16726,9 @@
       "index": 1162,
       "host": "milo.networkforexir.site",
       "ips": [
+        "168.222.43.53",
         "178.83.45.226",
-        "155.117.5.208",
-        "168.222.43.53"
+        "155.117.5.208"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -16738,14 +16738,14 @@
           "city": "Limburg an der Lahn"
         },
         {
-          "country": "France",
-          "country_code": "FR",
-          "city": "Gravelines"
-        },
-        {
           "country": "Germany",
           "country_code": "DE",
           "city": "Limburg an der Lahn"
+        },
+        {
+          "country": "France",
+          "country_code": "FR",
+          "city": "Gravelines"
         }
       ]
     },
@@ -16843,9 +16843,9 @@
       "index": 1169,
       "host": "milo.networkforexir.site",
       "ips": [
+        "168.222.43.53",
         "178.83.45.226",
-        "155.117.5.208",
-        "168.222.43.53"
+        "155.117.5.208"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -16855,14 +16855,14 @@
           "city": "Limburg an der Lahn"
         },
         {
-          "country": "France",
-          "country_code": "FR",
-          "city": "Gravelines"
-        },
-        {
           "country": "Germany",
           "country_code": "DE",
           "city": "Limburg an der Lahn"
+        },
+        {
+          "country": "France",
+          "country_code": "FR",
+          "city": "Gravelines"
         }
       ]
     },
@@ -16915,8 +16915,8 @@
       "index": 1173,
       "host": "milo.rubinaz.xyz",
       "ips": [
-        "178.83.45.226",
         "168.222.43.53",
+        "178.83.45.226",
         "155.117.5.208"
       ],
       "region": "UNKNOWN",
@@ -17957,8 +17957,8 @@
       "index": 1251,
       "host": "in002.zestapp778.com",
       "ips": [
-        "172.67.213.58",
         "104.21.23.200",
+        "172.67.213.58",
         "2606:4700:3030::6815:17c8",
         "2606:4700:3036::ac43:d53a"
       ],
@@ -18691,8 +18691,8 @@
       "ips": [
         "104.21.58.37",
         "172.67.199.126",
-        "2606:4700:3037::6815:3a25",
-        "2606:4700:3033::ac43:c77e"
+        "2606:4700:3033::ac43:c77e",
+        "2606:4700:3037::6815:3a25"
       ],
       "region": "OTHER",
       "geoip": [
@@ -18782,21 +18782,21 @@
       "index": 1300,
       "host": "connect.wecantos.site",
       "ips": [
-        "168.222.43.53",
         "155.117.5.208",
+        "168.222.43.53",
         "178.83.45.226"
       ],
       "region": "UNKNOWN",
       "geoip": [
         {
-          "country": "Germany",
-          "country_code": "DE",
-          "city": "Limburg an der Lahn"
-        },
-        {
           "country": "France",
           "country_code": "FR",
           "city": "Gravelines"
+        },
+        {
+          "country": "Germany",
+          "country_code": "DE",
+          "city": "Limburg an der Lahn"
         },
         {
           "country": "Germany",
@@ -19392,21 +19392,21 @@
       "index": 1338,
       "host": "connect.wecantos.site",
       "ips": [
-        "168.222.43.53",
         "155.117.5.208",
+        "168.222.43.53",
         "178.83.45.226"
       ],
       "region": "UNKNOWN",
       "geoip": [
         {
-          "country": "Germany",
-          "country_code": "DE",
-          "city": "Limburg an der Lahn"
-        },
-        {
           "country": "France",
           "country_code": "FR",
           "city": "Gravelines"
+        },
+        {
+          "country": "Germany",
+          "country_code": "DE",
+          "city": "Limburg an der Lahn"
         },
         {
           "country": "Germany",
@@ -19419,9 +19419,9 @@
       "index": 1339,
       "host": "milo.networkforexir.site",
       "ips": [
+        "168.222.43.53",
         "178.83.45.226",
-        "155.117.5.208",
-        "168.222.43.53"
+        "155.117.5.208"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -19431,14 +19431,14 @@
           "city": "Limburg an der Lahn"
         },
         {
-          "country": "France",
-          "country_code": "FR",
-          "city": "Gravelines"
-        },
-        {
           "country": "Germany",
           "country_code": "DE",
           "city": "Limburg an der Lahn"
+        },
+        {
+          "country": "France",
+          "country_code": "FR",
+          "city": "Gravelines"
         }
       ]
     },
@@ -19563,8 +19563,8 @@
       "index": 1347,
       "host": "milo.rubinaz.xyz",
       "ips": [
-        "178.83.45.226",
         "168.222.43.53",
+        "178.83.45.226",
         "155.117.5.208"
       ],
       "region": "UNKNOWN",
@@ -19725,8 +19725,8 @@
       "index": 1357,
       "host": "milo.rubinaz.xyz",
       "ips": [
-        "178.83.45.226",
         "168.222.43.53",
+        "178.83.45.226",
         "155.117.5.208"
       ],
       "region": "UNKNOWN",
@@ -19819,8 +19819,8 @@
       "index": 1363,
       "host": "milo.rubinaz.xyz",
       "ips": [
-        "178.83.45.226",
         "168.222.43.53",
+        "178.83.45.226",
         "155.117.5.208"
       ],
       "region": "UNKNOWN",
@@ -19951,8 +19951,8 @@
       "index": 1371,
       "host": "milo.rubinaz.xyz",
       "ips": [
-        "178.83.45.226",
         "168.222.43.53",
+        "178.83.45.226",
         "155.117.5.208"
       ],
       "region": "UNKNOWN",
@@ -20038,9 +20038,9 @@
       "index": 1376,
       "host": "milo.networkforexir.site",
       "ips": [
+        "168.222.43.53",
         "178.83.45.226",
-        "155.117.5.208",
-        "168.222.43.53"
+        "155.117.5.208"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -20050,14 +20050,14 @@
           "city": "Limburg an der Lahn"
         },
         {
-          "country": "France",
-          "country_code": "FR",
-          "city": "Gravelines"
-        },
-        {
           "country": "Germany",
           "country_code": "DE",
           "city": "Limburg an der Lahn"
+        },
+        {
+          "country": "France",
+          "country_code": "FR",
+          "city": "Gravelines"
         }
       ]
     },
@@ -21954,8 +21954,8 @@
       "ips": [
         "104.21.58.37",
         "172.67.199.126",
-        "2606:4700:3037::6815:3a25",
-        "2606:4700:3033::ac43:c77e"
+        "2606:4700:3033::ac43:c77e",
+        "2606:4700:3037::6815:3a25"
       ],
       "region": "OTHER",
       "geoip": [
@@ -23156,8 +23156,8 @@
       "index": 1588,
       "host": "milo.rubinaz.xyz",
       "ips": [
-        "178.83.45.226",
         "168.222.43.53",
+        "178.83.45.226",
         "155.117.5.208"
       ],
       "region": "UNKNOWN",
@@ -25329,8 +25329,8 @@
       "ips": [
         "104.21.58.37",
         "172.67.199.126",
-        "2606:4700:3037::6815:3a25",
-        "2606:4700:3033::ac43:c77e"
+        "2606:4700:3033::ac43:c77e",
+        "2606:4700:3037::6815:3a25"
       ],
       "region": "OTHER",
       "geoip": [
@@ -25525,21 +25525,21 @@
       "index": 1747,
       "host": "connect.wecantos.site",
       "ips": [
-        "168.222.43.53",
         "155.117.5.208",
+        "168.222.43.53",
         "178.83.45.226"
       ],
       "region": "UNKNOWN",
       "geoip": [
         {
-          "country": "Germany",
-          "country_code": "DE",
-          "city": "Limburg an der Lahn"
-        },
-        {
           "country": "France",
           "country_code": "FR",
           "city": "Gravelines"
+        },
+        {
+          "country": "Germany",
+          "country_code": "DE",
+          "city": "Limburg an der Lahn"
         },
         {
           "country": "Germany",
