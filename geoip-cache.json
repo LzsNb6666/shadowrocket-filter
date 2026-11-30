@@ -2548,5 +2548,15 @@
     "country": "United States",
     "country_code": "US",
     "city": "San Jose"
+  },
+  "50.18.235.190": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "San Jose"
+  },
+  "153.52.84.118": {
+    "country": "France",
+    "country_code": "FR",
+    "city": "Paris"
   }
 }
