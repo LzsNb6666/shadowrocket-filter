@@ -5463,5 +5463,45 @@
     "country": "Sweden",
     "country_code": "SE",
     "city": "Stockholm"
+  },
+  "13.143.239.156": {
+    "country": "Estonia",
+    "country_code": "EE",
+    "city": "Tallinn"
+  },
+  "79.182.55.153": {
+    "country": "Netherlands",
+    "country_code": "NL",
+    "city": "Kerkrade"
+  },
+  "79.182.59.203": {
+    "country": "Germany",
+    "country_code": "DE",
+    "city": "Frankfurt am Main"
+  },
+  "153.52.84.48": {
+    "country": "France",
+    "country_code": "FR",
+    "city": "Paris"
+  },
+  "146.75.41.242": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2a04:4e42:5::498": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "82.27.77.201": {
+    "country": "Belarus",
+    "country_code": "BY",
+    "city": "Minsk"
+  },
+  "196.196.148.241": {
+    "country": "Estonia",
+    "country_code": "EE",
+    "city": "Tallinn"
   }
 }

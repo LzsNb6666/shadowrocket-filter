@@ -1,14 +1,14 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "original_nodes": 1815,
-  "filtered_nodes": 728,
-  "excluded_nodes": 1087,
+  "filtered_nodes": 738,
+  "excluded_nodes": 1077,
   "kept_regions": {
     "JP": 72,
     "TW": 28,
     "KR": 32,
-    "SG": 163,
-    "UNKNOWN": 433
+    "SG": 161,
+    "UNKNOWN": 445
   },
   "format": "Base64",
   "unknown_nodes_kept": true

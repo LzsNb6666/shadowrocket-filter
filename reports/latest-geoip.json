@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1815,
-  "unique_cached_ips": 1093,
-  "requests_used_today_utc": 63,
+  "unique_cached_ips": 1101,
+  "requests_used_today_utc": 8,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -14,9 +14,9 @@
     "JP": 72,
     "TW": 28,
     "KR": 32,
-    "SG": 163,
-    "OTHER": 1087,
-    "UNKNOWN": 433
+    "SG": 161,
+    "OTHER": 1077,
+    "UNKNOWN": 445
   },
   "results": [
     {
@@ -757,17 +757,9 @@
     {
       "index": 50,
       "host": "leviko-sg0538.shopingggg.ir",
-      "ips": [
-        "149.88.106.74"
-      ],
-      "region": "SG",
-      "geoip": [
-        {
-          "country": "Singapore",
-          "country_code": "SG",
-          "city": "Singapore"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 51,
@@ -2177,17 +2169,9 @@
     {
       "index": 160,
       "host": "leviko-sg2600.shopingggg.ir",
-      "ips": [
-        "149.88.106.74"
-      ],
-      "region": "SG",
-      "geoip": [
-        {
-          "country": "Singapore",
-          "country_code": "SG",
-          "city": "Singapore"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 161,
@@ -7177,17 +7161,9 @@
     {
       "index": 522,
       "host": "leviko-de6079.shopingggg.ir",
-      "ips": [
-        "191.44.118.152"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Germany",
-          "country_code": "DE",
-          "city": "Berlin"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 523,
@@ -8414,17 +8390,9 @@
     {
       "index": 637,
       "host": "leviko-us3698.shopingggg.ir",
-      "ips": [
-        "15.204.233.41"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "United States",
-          "country_code": "US",
-          "city": "Washington"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 638,
@@ -8537,8 +8505,8 @@
       "ips": [
         "104.21.1.78",
         "172.67.128.201",
-        "2606:4700:3032::ac43:80c9",
-        "2606:4700:3033::6815:14e"
+        "2606:4700:3033::6815:14e",
+        "2606:4700:3032::ac43:80c9"
       ],
       "region": "OTHER",
       "geoip": [
@@ -12197,17 +12165,9 @@
     {
       "index": 926,
       "host": "leviko-gb3626.shopingggg.ir",
-      "ips": [
-        "141.98.101.178"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "city": "Manchester"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 927,
@@ -12558,14 +12518,14 @@
       "index": 950,
       "host": "020684g.us3.h1clayd.click",
       "ips": [
-        "216.219.92.98"
+        "13.143.239.156"
       ],
       "region": "OTHER",
       "geoip": [
         {
-          "country": "United States",
-          "country_code": "US",
-          "city": "Englewood Cliffs"
+          "country": "Estonia",
+          "country_code": "EE",
+          "city": "Tallinn"
         }
       ]
     },
@@ -13128,14 +13088,14 @@
       "index": 984,
       "host": "a6225ag.nl24.h1clayd.shop",
       "ips": [
-        "9.247.54.201"
+        "79.182.55.153"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "Netherlands",
           "country_code": "NL",
-          "city": "Amsterdam"
+          "city": "Kerkrade"
         }
       ]
     },
@@ -13548,14 +13508,14 @@
       "index": 1012,
       "host": "179e8ft.us3.h1clayd.click",
       "ips": [
-        "216.219.92.98"
+        "13.143.239.156"
       ],
       "region": "OTHER",
       "geoip": [
         {
-          "country": "United States",
-          "country_code": "US",
-          "city": "Englewood Cliffs"
+          "country": "Estonia",
+          "country_code": "EE",
+          "city": "Tallinn"
         }
       ]
     },
@@ -14013,14 +13973,14 @@
       "index": 1043,
       "host": "179e8ft.us3.h1clayd.click",
       "ips": [
-        "216.219.92.98"
+        "13.143.239.156"
       ],
       "region": "OTHER",
       "geoip": [
         {
-          "country": "United States",
-          "country_code": "US",
-          "city": "Englewood Cliffs"
+          "country": "Estonia",
+          "country_code": "EE",
+          "city": "Tallinn"
         }
       ]
     },
@@ -14073,14 +14033,14 @@
       "index": 1047,
       "host": "e293c7t.us3.h1clayd.click",
       "ips": [
-        "216.219.92.98"
+        "13.143.239.156"
       ],
       "region": "OTHER",
       "geoip": [
         {
-          "country": "United States",
-          "country_code": "US",
-          "city": "Englewood Cliffs"
+          "country": "Estonia",
+          "country_code": "EE",
+          "city": "Tallinn"
         }
       ]
     },
@@ -14702,17 +14662,9 @@
     {
       "index": 1089,
       "host": "leviko-de6079.shopingggg.ir",
-      "ips": [
-        "191.44.118.152"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Germany",
-          "country_code": "DE",
-          "city": "Berlin"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 1090,
@@ -15107,17 +15059,9 @@
     {
       "index": 1116,
       "host": "leviko-de6079.shopingggg.ir",
-      "ips": [
-        "191.44.118.152"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Germany",
-          "country_code": "DE",
-          "city": "Berlin"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 1117,
@@ -17351,17 +17295,9 @@
     {
       "index": 1308,
       "host": "leviko-us2734.shopingggg.ir",
-      "ips": [
-        "23.191.200.207"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "United States",
-          "country_code": "US",
-          "city": "Philadelphia"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 1309,
@@ -17403,7 +17339,7 @@
       "index": 1311,
       "host": "fdd919g.de40.h1clayd.shop",
       "ips": [
-        "79.182.59.196"
+        "79.182.59.203"
       ],
       "region": "OTHER",
       "geoip": [
@@ -17700,14 +17636,14 @@
       "index": 1330,
       "host": "e293c7t.us3.h1clayd.click",
       "ips": [
-        "216.219.92.98"
+        "13.143.239.156"
       ],
       "region": "OTHER",
       "geoip": [
         {
-          "country": "United States",
-          "country_code": "US",
-          "city": "Englewood Cliffs"
+          "country": "Estonia",
+          "country_code": "EE",
+          "city": "Tallinn"
         }
       ]
     },
@@ -17925,14 +17861,14 @@
       "index": 1345,
       "host": "a6225ag.nl24.h1clayd.shop",
       "ips": [
-        "9.247.54.201"
+        "79.182.55.153"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "Netherlands",
           "country_code": "NL",
-          "city": "Amsterdam"
+          "city": "Kerkrade"
         }
       ]
     },
@@ -19019,17 +18955,9 @@
     {
       "index": 1418,
       "host": "leviko-de6079.shopingggg.ir",
-      "ips": [
-        "191.44.118.152"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Germany",
-          "country_code": "DE",
-          "city": "Berlin"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 1419,
@@ -19110,14 +19038,14 @@
       "index": 1424,
       "host": "179e8ft.us3.h1clayd.click",
       "ips": [
-        "216.219.92.98"
+        "13.143.239.156"
       ],
       "region": "OTHER",
       "geoip": [
         {
-          "country": "United States",
-          "country_code": "US",
-          "city": "Englewood Cliffs"
+          "country": "Estonia",
+          "country_code": "EE",
+          "city": "Tallinn"
         }
       ]
     },
@@ -19425,7 +19353,7 @@
       "index": 1445,
       "host": "edge.bookmai.com",
       "ips": [
-        "153.52.84.241"
+        "153.52.84.48"
       ],
       "region": "OTHER",
       "geoip": [
@@ -19533,7 +19461,7 @@
       "index": 1451,
       "host": "edge.bookmai.com",
       "ips": [
-        "153.52.84.241"
+        "153.52.84.48"
       ],
       "region": "OTHER",
       "geoip": [
@@ -19818,7 +19746,7 @@
       "index": 1470,
       "host": "edge.bookmai.com",
       "ips": [
-        "153.52.84.241"
+        "153.52.84.48"
       ],
       "region": "OTHER",
       "geoip": [
@@ -22570,20 +22498,20 @@
       "index": 1706,
       "host": "ghosts-spasm.quick-cdn.net",
       "ips": [
-        "146.75.37.242",
-        "2a04:4e42:77::498"
+        "146.75.41.242",
+        "2a04:4e42:5::498"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Seattle"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Seattle"
         }
       ]
     },
@@ -22875,17 +22803,9 @@
     {
       "index": 1726,
       "host": "leviko-de6079.shopingggg.ir",
-      "ips": [
-        "191.44.118.152"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Germany",
-          "country_code": "DE",
-          "city": "Berlin"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 1727,
@@ -23415,17 +23335,9 @@
     {
       "index": 1762,
       "host": "leviko-es8085.shopingggg.ir",
-      "ips": [
-        "194.87.45.100"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Spain",
-          "country_code": "ES",
-          "city": "Madrid"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 1763,
@@ -23461,14 +23373,14 @@
       "index": 1765,
       "host": "ac08d6g.nl9.h1clayd.click",
       "ips": [
-        "38.17.65.211"
+        "82.27.77.201"
       ],
       "region": "OTHER",
       "geoip": [
         {
-          "country": "Turkey",
-          "country_code": "TR",
-          "city": "Istanbul"
+          "country": "Belarus",
+          "country_code": "BY",
+          "city": "Minsk"
         }
       ]
     },
@@ -23731,7 +23643,7 @@
       "index": 1783,
       "host": "edge.bookmai.com",
       "ips": [
-        "153.52.84.241"
+        "153.52.84.48"
       ],
       "region": "OTHER",
       "geoip": [
@@ -23776,14 +23688,14 @@
       "index": 1786,
       "host": "ac08d6g.nl9.h1clayd.click",
       "ips": [
-        "38.17.65.211"
+        "82.27.77.201"
       ],
       "region": "OTHER",
       "geoip": [
         {
-          "country": "Turkey",
-          "country_code": "TR",
-          "city": "Istanbul"
+          "country": "Belarus",
+          "country_code": "BY",
+          "city": "Minsk"
         }
       ]
     },
@@ -23866,7 +23778,7 @@
       "index": 1792,
       "host": "edge.bookmai.com",
       "ips": [
-        "153.52.84.241"
+        "153.52.84.48"
       ],
       "region": "OTHER",
       "geoip": [
@@ -23911,22 +23823,7 @@
       "index": 1795,
       "host": "a6888ft.nl24.h1clayd.shop",
       "ips": [
-        "9.247.54.201"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Netherlands",
-          "country_code": "NL",
-          "city": "Amsterdam"
-        }
-      ]
-    },
-    {
-      "index": 1796,
-      "host": "e89c7eg.fi7.h1clayd.click",
-      "ips": [
-        "79.182.70.84"
+        "79.182.55.153"
       ],
       "region": "OTHER",
       "geoip": [
@@ -23934,6 +23831,21 @@
           "country": "Netherlands",
           "country_code": "NL",
           "city": "Kerkrade"
+        }
+      ]
+    },
+    {
+      "index": 1796,
+      "host": "e89c7eg.fi7.h1clayd.click",
+      "ips": [
+        "196.196.148.241"
+      ],
+      "region": "OTHER",
+      "geoip": [
+        {
+          "country": "Estonia",
+          "country_code": "EE",
+          "city": "Tallinn"
         }
       ]
     },
@@ -24015,17 +23927,9 @@
     {
       "index": 1802,
       "host": "leviko-pl4280.shopingggg.ir",
-      "ips": [
-        "201.58.178.236"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Poland",
-          "country_code": "PL",
-          "city": "Warsaw"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 1803,
