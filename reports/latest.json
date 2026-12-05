@@ -1,18 +1,18 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
-  "raw_size_bytes": 515068,
-  "decoded_lines": 1717,
-  "node_count": 1717,
+  "raw_size_bytes": 543396,
+  "decoded_lines": 1774,
+  "node_count": 1774,
   "protocols": {
-    "hy2": 198,
-    "ss": 164,
-    "vless": 729,
-    "vmess": 613,
-    "trojan": 13
+    "hy2": 144,
+    "ss": 123,
+    "trojan": 24,
+    "vless": 899,
+    "vmess": 584
   },
   "host_types": {
-    "IP": 950,
-    "域名": 767
+    "IP": 1034,
+    "域名": 740
   },
   "samples": [
     {
@@ -21,23 +21,15 @@
     },
     {
       "protocol": "hy2",
-      "host": "129.225.181.46"
+      "host": "132.226.226.189"
     },
     {
       "protocol": "hy2",
-      "host": "129.225.181.46"
-    },
-    {
-      "protocol": "hy2",
-      "host": "129.225.181.46"
+      "host": "8.211.175.236"
     },
     {
       "protocol": "hy2",
       "host": "152.70.237.123"
-    },
-    {
-      "protocol": "hy2",
-      "host": "132.226.226.189"
     },
     {
       "protocol": "hy2",
@@ -45,7 +37,15 @@
     },
     {
       "protocol": "hy2",
-      "host": "152.70.237.123"
+      "host": "kd1.kr.fastline0927.com"
+    },
+    {
+      "protocol": "hy2",
+      "host": "sky1.tw.fastline0927.com"
+    },
+    {
+      "protocol": "hy2",
+      "host": "103.115.109.49"
     }
   ],
   "note": "本版本只统计，不筛选、不删除节点。"
