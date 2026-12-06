@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1774,
-  "unique_cached_ips": 1304,
-  "requests_used_today_utc": 203,
+  "unique_cached_ips": 1323,
+  "requests_used_today_utc": 19,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -1178,40 +1178,40 @@
       "index": 78,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.225.61.59",
-        "13.225.61.29",
-        "13.225.61.121",
-        "13.225.61.63",
-        "2600:9000:21da:7400:4:b6e5:55c0:93a1",
-        "2600:9000:21da:fe00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:e200:4:b6e5:55c0:93a1",
-        "2600:9000:21da:ea00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:1e00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:c600:4:b6e5:55c0:93a1",
-        "2600:9000:21da:600:4:b6e5:55c0:93a1",
-        "2600:9000:21da:3000:4:b6e5:55c0:93a1"
+        "13.227.65.33",
+        "13.227.65.57",
+        "13.227.65.73",
+        "13.227.65.121",
+        "2600:9000:2202:aa00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:ea00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:c200:4:b6e5:55c0:93a1",
+        "2600:9000:2202:1600:4:b6e5:55c0:93a1",
+        "2600:9000:2202:3a00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:b400:4:b6e5:55c0:93a1",
+        "2600:9000:2202:d000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:7c00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
@@ -1304,40 +1304,40 @@
       "index": 82,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.225.61.59",
-        "13.225.61.29",
-        "13.225.61.121",
-        "13.225.61.63",
-        "2600:9000:21da:7400:4:b6e5:55c0:93a1",
-        "2600:9000:21da:fe00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:e200:4:b6e5:55c0:93a1",
-        "2600:9000:21da:ea00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:1e00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:c600:4:b6e5:55c0:93a1",
-        "2600:9000:21da:600:4:b6e5:55c0:93a1",
-        "2600:9000:21da:3000:4:b6e5:55c0:93a1"
+        "13.227.65.33",
+        "13.227.65.57",
+        "13.227.65.73",
+        "13.227.65.121",
+        "2600:9000:2202:aa00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:ea00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:c200:4:b6e5:55c0:93a1",
+        "2600:9000:2202:1600:4:b6e5:55c0:93a1",
+        "2600:9000:2202:3a00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:b400:4:b6e5:55c0:93a1",
+        "2600:9000:2202:d000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:7c00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
@@ -2110,40 +2110,40 @@
       "index": 142,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.225.61.59",
-        "13.225.61.29",
-        "13.225.61.121",
-        "13.225.61.63",
-        "2600:9000:21da:7400:4:b6e5:55c0:93a1",
-        "2600:9000:21da:fe00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:e200:4:b6e5:55c0:93a1",
-        "2600:9000:21da:ea00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:1e00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:c600:4:b6e5:55c0:93a1",
-        "2600:9000:21da:600:4:b6e5:55c0:93a1",
-        "2600:9000:21da:3000:4:b6e5:55c0:93a1"
+        "13.227.65.33",
+        "13.227.65.57",
+        "13.227.65.73",
+        "13.227.65.121",
+        "2600:9000:2202:aa00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:ea00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:c200:4:b6e5:55c0:93a1",
+        "2600:9000:2202:1600:4:b6e5:55c0:93a1",
+        "2600:9000:2202:3a00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:b400:4:b6e5:55c0:93a1",
+        "2600:9000:2202:d000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:7c00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
@@ -2446,40 +2446,40 @@
       "index": 160,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.225.61.59",
-        "13.225.61.29",
-        "13.225.61.121",
-        "13.225.61.63",
-        "2600:9000:21da:7400:4:b6e5:55c0:93a1",
-        "2600:9000:21da:fe00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:e200:4:b6e5:55c0:93a1",
-        "2600:9000:21da:ea00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:1e00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:c600:4:b6e5:55c0:93a1",
-        "2600:9000:21da:600:4:b6e5:55c0:93a1",
-        "2600:9000:21da:3000:4:b6e5:55c0:93a1"
+        "13.227.65.33",
+        "13.227.65.57",
+        "13.227.65.73",
+        "13.227.65.121",
+        "2600:9000:2202:aa00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:ea00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:c200:4:b6e5:55c0:93a1",
+        "2600:9000:2202:1600:4:b6e5:55c0:93a1",
+        "2600:9000:2202:3a00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:b400:4:b6e5:55c0:93a1",
+        "2600:9000:2202:d000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:7c00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
@@ -5069,8 +5069,8 @@
       "ips": [
         "170.114.46.6",
         "170.114.45.6",
-        "2407:30c0:181::6",
-        "2407:30c0:180::6"
+        "2407:30c0:180::6",
+        "2407:30c0:181::6"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -5192,8 +5192,8 @@
       "ips": [
         "172.67.139.156",
         "104.21.70.212",
-        "2606:4700:3036::ac43:8b9c",
-        "2606:4700:3035::6815:46d4"
+        "2606:4700:3035::6815:46d4",
+        "2606:4700:3036::ac43:8b9c"
       ],
       "region": "OTHER",
       "geoip": [
@@ -5450,8 +5450,8 @@
       "ips": [
         "170.114.46.6",
         "170.114.45.6",
-        "2407:30c0:181::6",
-        "2407:30c0:180::6"
+        "2407:30c0:180::6",
+        "2407:30c0:181::6"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -6282,20 +6282,20 @@
       "index": 446,
       "host": "wryly-messiest.video-streams.org",
       "ips": [
-        "151.101.161.242",
-        "2a04:4e42:8a::498"
+        "146.75.29.242",
+        "2a04:4e42:95::498"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         }
       ]
     },
@@ -8241,8 +8241,8 @@
       "ips": [
         "170.114.46.6",
         "170.114.45.6",
-        "2407:30c0:181::6",
-        "2407:30c0:180::6"
+        "2407:30c0:180::6",
+        "2407:30c0:181::6"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -8409,8 +8409,8 @@
       "ips": [
         "170.114.46.6",
         "170.114.45.6",
-        "2407:30c0:181::6",
-        "2407:30c0:180::6"
+        "2407:30c0:180::6",
+        "2407:30c0:181::6"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -8971,20 +8971,20 @@
       "index": 661,
       "host": "wryly-messiest.video-streams.org",
       "ips": [
-        "151.101.161.242",
-        "2a04:4e42:8a::498"
+        "146.75.29.242",
+        "2a04:4e42:95::498"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         }
       ]
     },
@@ -11424,7 +11424,7 @@
       "index": 862,
       "host": "t2w2t2w2.bpca2026.top",
       "ips": [
-        "61.223.123.181"
+        "36.235.163.53"
       ],
       "region": "TW",
       "geoip": [
@@ -11784,14 +11784,14 @@
       "index": 886,
       "host": "qskj.176jack.xyz",
       "ips": [
-        "216.167.119.75"
+        "118.145.132.255"
       ],
       "region": "OTHER",
       "geoip": [
         {
-          "country": "United States",
-          "country_code": "US",
-          "city": "Los Angeles"
+          "country": "China",
+          "country_code": "CN",
+          "city": "Guangzhou"
         }
       ]
     },
@@ -11814,40 +11814,40 @@
       "index": 888,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.225.61.59",
-        "13.225.61.29",
-        "13.225.61.121",
-        "13.225.61.63",
-        "2600:9000:21da:7400:4:b6e5:55c0:93a1",
-        "2600:9000:21da:fe00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:e200:4:b6e5:55c0:93a1",
-        "2600:9000:21da:ea00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:1e00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:c600:4:b6e5:55c0:93a1",
-        "2600:9000:21da:600:4:b6e5:55c0:93a1",
-        "2600:9000:21da:3000:4:b6e5:55c0:93a1"
+        "13.227.65.33",
+        "13.227.65.57",
+        "13.227.65.73",
+        "13.227.65.121",
+        "2600:9000:2202:aa00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:ea00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:c200:4:b6e5:55c0:93a1",
+        "2600:9000:2202:1600:4:b6e5:55c0:93a1",
+        "2600:9000:2202:3a00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:b400:4:b6e5:55c0:93a1",
+        "2600:9000:2202:d000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:7c00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
@@ -12990,40 +12990,40 @@
       "index": 962,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.225.61.59",
-        "13.225.61.29",
-        "13.225.61.121",
-        "13.225.61.63",
-        "2600:9000:21da:7400:4:b6e5:55c0:93a1",
-        "2600:9000:21da:fe00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:e200:4:b6e5:55c0:93a1",
-        "2600:9000:21da:ea00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:1e00:4:b6e5:55c0:93a1",
-        "2600:9000:21da:c600:4:b6e5:55c0:93a1",
-        "2600:9000:21da:600:4:b6e5:55c0:93a1",
-        "2600:9000:21da:3000:4:b6e5:55c0:93a1"
+        "13.227.65.33",
+        "13.227.65.57",
+        "13.227.65.73",
+        "13.227.65.121",
+        "2600:9000:2202:aa00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:ea00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:c200:4:b6e5:55c0:93a1",
+        "2600:9000:2202:1600:4:b6e5:55c0:93a1",
+        "2600:9000:2202:3a00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:b400:4:b6e5:55c0:93a1",
+        "2600:9000:2202:d000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:7c00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
@@ -15096,8 +15096,8 @@
       "index": 1170,
       "host": "vpn-hk-004.fastervpn.world",
       "ips": [
-        "202.146.222.54",
         "192.253.229.199",
+        "202.146.222.54",
         "202.146.222.174"
       ],
       "region": "OTHER",
@@ -15633,14 +15633,14 @@
       "index": 1205,
       "host": "zhilegelian444.bpca2026.top",
       "ips": [
-        "61.224.77.42"
+        "61.224.102.240"
       ],
       "region": "TW",
       "geoip": [
         {
           "country": "Taiwan",
           "country_code": "TW",
-          "city": "Chang-hua"
+          "city": "Yuanlin"
         }
       ]
     },
@@ -15860,8 +15860,8 @@
       "ips": [
         "170.114.46.6",
         "170.114.45.6",
-        "2407:30c0:181::6",
-        "2407:30c0:180::6"
+        "2407:30c0:180::6",
+        "2407:30c0:181::6"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -17498,8 +17498,8 @@
       "ips": [
         "170.114.46.6",
         "170.114.45.6",
-        "2407:30c0:181::6",
-        "2407:30c0:180::6"
+        "2407:30c0:180::6",
+        "2407:30c0:181::6"
       ],
       "region": "UNKNOWN",
       "geoip": [
@@ -17529,7 +17529,7 @@
       "index": 1327,
       "host": "f1a8d9g.se5.hopnode.icu",
       "ips": [
-        "83.141.76.79"
+        "153.56.231.178"
       ],
       "region": "OTHER",
       "geoip": [
@@ -18024,7 +18024,7 @@
       "index": 1360,
       "host": "f1a8d9g.se5.hopnode.icu",
       "ips": [
-        "83.141.76.79"
+        "153.56.231.178"
       ],
       "region": "OTHER",
       "geoip": [
@@ -19743,8 +19743,8 @@
       "ips": [
         "172.64.146.66",
         "104.18.41.190",
-        "2a06:98c1:310b::ac40:9242",
-        "2a06:98c1:3100::6812:29be"
+        "2a06:98c1:3100::6812:29be",
+        "2a06:98c1:310b::ac40:9242"
       ],
       "region": "OTHER",
       "geoip": [
@@ -20443,20 +20443,20 @@
       "index": 1567,
       "host": "guessable-turnpikes.cdn-content.com",
       "ips": [
-        "151.101.161.242",
-        "2a04:4e42:26::498"
+        "140.248.149.242",
+        "2a04:4e42:79::498"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Dallas"
+          "city": "Washington"
         }
       ]
     },
@@ -20914,7 +20914,7 @@
       "index": 1598,
       "host": "nl-ams-ovh-03.kolhoz.fuck-rkn.xyz",
       "ips": [
-        "37.235.217.8"
+        "37.235.217.117"
       ],
       "region": "OTHER",
       "geoip": [

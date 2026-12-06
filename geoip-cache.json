@@ -6518,5 +6518,100 @@
     "country": "Germany",
     "country_code": "DE",
     "city": "Nuremberg"
+  },
+  "13.227.65.33": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Washington"
+  },
+  "13.227.65.57": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Washington"
+  },
+  "13.227.65.73": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Washington"
+  },
+  "13.227.65.121": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Washington"
+  },
+  "2600:9000:2202:aa00:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2202:ea00:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2202:c200:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2202:1600:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2202:3a00:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2202:b400:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2202:d000:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2202:7c00:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "146.75.29.242": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Washington"
+  },
+  "36.235.163.53": {
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Chang-hua"
+  },
+  "118.145.132.255": {
+    "country": "China",
+    "country_code": "CN",
+    "city": "Guangzhou"
+  },
+  "61.224.102.240": {
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Yuanlin"
+  },
+  "153.56.231.178": {
+    "country": "Germany",
+    "country_code": "DE",
+    "city": "Frankfurt am Main"
+  },
+  "2a04:4e42:79::498": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Washington"
+  },
+  "37.235.217.117": {
+    "country": "Germany",
+    "country_code": "DE",
+    "city": "Berlin"
   }
 }
