@@ -8273,5 +8273,70 @@
     "country": "Estonia",
     "country_code": "EE",
     "city": "Tallinn"
+  },
+  "99.84.237.58": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Atlanta"
+  },
+  "99.84.237.47": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Atlanta"
+  },
+  "99.84.237.110": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Atlanta"
+  },
+  "99.84.237.18": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Atlanta"
+  },
+  "2600:9000:2061:3a00:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2061:f400:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2061:8400:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2061:7200:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2061:c400:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2061:ce00:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2061:b800:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "2600:9000:2061:7c00:4:b6e5:55c0:93a1": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Seattle"
+  },
+  "84.75.64.134": {
+    "country": "United States",
+    "country_code": "US",
+    "city": "Washington"
   }
 }
