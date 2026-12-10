@@ -1,18 +1,18 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
-  "raw_size_bytes": 532616,
-  "decoded_lines": 1758,
-  "node_count": 1758,
+  "raw_size_bytes": 506276,
+  "decoded_lines": 1702,
+  "node_count": 1702,
   "protocols": {
-    "hy2": 175,
-    "ss": 148,
-    "vless": 863,
-    "vmess": 568,
-    "trojan": 4
+    "hy2": 210,
+    "ss": 154,
+    "vless": 709,
+    "vmess": 626,
+    "trojan": 3
   },
   "host_types": {
-    "IP": 1085,
-    "域名": 673
+    "IP": 941,
+    "域名": 761
   },
   "samples": [
     {
@@ -21,19 +21,11 @@
     },
     {
       "protocol": "hy2",
-      "host": "202.146.222.29"
+      "host": "129.225.181.46"
     },
     {
       "protocol": "hy2",
-      "host": "202.146.222.54"
-    },
-    {
-      "protocol": "hy2",
-      "host": "202.146.222.89"
-    },
-    {
-      "protocol": "hy2",
-      "host": "202.146.222.89"
+      "host": "8.211.175.236"
     },
     {
       "protocol": "hy2",
@@ -41,11 +33,19 @@
     },
     {
       "protocol": "hy2",
-      "host": "202.146.222.29"
+      "host": "129.225.181.46"
     },
     {
       "protocol": "hy2",
       "host": "152.70.237.123"
+    },
+    {
+      "protocol": "hy2",
+      "host": "vpn-tw-002.fastervpn.world"
+    },
+    {
+      "protocol": "hy2",
+      "host": "vpn-tw-002.fastervpn.world"
     }
   ],
   "note": "本版本只统计，不筛选、不删除节点。"
