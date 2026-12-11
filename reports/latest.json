@@ -1,23 +1,27 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
-  "raw_size_bytes": 506276,
-  "decoded_lines": 1702,
-  "node_count": 1702,
+  "raw_size_bytes": 496724,
+  "decoded_lines": 1653,
+  "node_count": 1653,
   "protocols": {
-    "hy2": 210,
-    "ss": 154,
-    "vless": 709,
-    "vmess": 626,
-    "trojan": 3
+    "hy2": 188,
+    "ss": 145,
+    "vless": 648,
+    "vmess": 656,
+    "trojan": 16
   },
   "host_types": {
-    "IP": 941,
-    "域名": 761
+    "IP": 870,
+    "域名": 783
   },
   "samples": [
     {
       "protocol": "hy2",
-      "host": "8.211.175.236"
+      "host": "129.225.181.46"
+    },
+    {
+      "protocol": "hy2",
+      "host": "129.225.181.46"
     },
     {
       "protocol": "hy2",
@@ -29,11 +33,7 @@
     },
     {
       "protocol": "hy2",
-      "host": "129.225.181.46"
-    },
-    {
-      "protocol": "hy2",
-      "host": "129.225.181.46"
+      "host": "152.70.237.123"
     },
     {
       "protocol": "hy2",
@@ -45,7 +45,7 @@
     },
     {
       "protocol": "hy2",
-      "host": "vpn-tw-002.fastervpn.world"
+      "host": "152.70.237.123"
     }
   ],
   "note": "本版本只统计，不筛选、不删除节点。"
