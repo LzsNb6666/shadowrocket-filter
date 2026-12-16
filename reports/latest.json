@@ -1,18 +1,18 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
-  "raw_size_bytes": 544572,
-  "decoded_lines": 1799,
-  "node_count": 1799,
+  "raw_size_bytes": 611868,
+  "decoded_lines": 1919,
+  "node_count": 1919,
   "protocols": {
-    "hy2": 162,
-    "ss": 151,
-    "trojan": 79,
-    "vless": 589,
-    "vmess": 818
+    "hy2": 107,
+    "ss": 122,
+    "trojan": 64,
+    "vless": 624,
+    "vmess": 1002
   },
   "host_types": {
-    "IP": 845,
-    "域名": 954
+    "IP": 805,
+    "域名": 1114
   },
   "samples": [
     {
@@ -21,31 +21,31 @@
     },
     {
       "protocol": "hy2",
-      "host": "8.211.175.236"
+      "host": "129.225.181.46"
+    },
+    {
+      "protocol": "hy2",
+      "host": "129.225.181.46"
+    },
+    {
+      "protocol": "hy2",
+      "host": "129.225.181.46"
+    },
+    {
+      "protocol": "hy2",
+      "host": "129.225.181.46"
+    },
+    {
+      "protocol": "hy2",
+      "host": "129.225.181.46"
     },
     {
       "protocol": "hy2",
       "host": "132.226.226.189"
     },
     {
-      "protocol": "hy2",
-      "host": "202.146.222.29"
-    },
-    {
       "protocol": "ss",
-      "host": "158.173.18.209"
-    },
-    {
-      "protocol": "ss",
-      "host": "188.208.51.18"
-    },
-    {
-      "protocol": "ss",
-      "host": "47.77.202.107"
-    },
-    {
-      "protocol": "trojan",
-      "host": "logical-kodiak.otter826.click"
+      "host": "151.247.44.9"
     }
   ],
   "note": "本版本只统计，不筛选、不删除节点。"
