@@ -1,31 +1,27 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
-  "raw_size_bytes": 472220,
-  "decoded_lines": 1637,
-  "node_count": 1637,
+  "raw_size_bytes": 498008,
+  "decoded_lines": 1715,
+  "node_count": 1715,
   "protocols": {
-    "hy2": 198,
-    "trojan": 64,
-    "vless": 592,
-    "vmess": 602,
-    "ss": 181
+    "hy2": 169,
+    "ss": 129,
+    "trojan": 65,
+    "vless": 795,
+    "vmess": 557
   },
   "host_types": {
-    "域名": 759,
-    "IP": 878
+    "IP": 987,
+    "域名": 728
   },
   "samples": [
     {
       "protocol": "hy2",
-      "host": "oracle.fuxe-source.top"
-    },
-    {
-      "protocol": "hy2",
-      "host": "38.207.136.9"
-    },
-    {
-      "protocol": "hy2",
       "host": "129.225.181.46"
+    },
+    {
+      "protocol": "ss",
+      "host": "54.247.223.133"
     },
     {
       "protocol": "trojan",
@@ -41,11 +37,15 @@
     },
     {
       "protocol": "trojan",
-      "host": "185.14.47.138"
+      "host": "peaceful-lamprey.otter826.click"
+    },
+    {
+      "protocol": "trojan",
+      "host": "liked-doe.otter826.click"
     },
     {
       "protocol": "vless",
-      "host": "23.175.24.62"
+      "host": "103.137.215.121"
     }
   ],
   "note": "本版本只统计，不筛选、不删除节点。"
