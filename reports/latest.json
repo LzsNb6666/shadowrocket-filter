@@ -1,23 +1,27 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
-  "raw_size_bytes": 611868,
-  "decoded_lines": 1919,
-  "node_count": 1919,
+  "raw_size_bytes": 609080,
+  "decoded_lines": 1923,
+  "node_count": 1923,
   "protocols": {
-    "hy2": 107,
-    "ss": 122,
-    "trojan": 64,
-    "vless": 624,
-    "vmess": 1002
+    "hy2": 105,
+    "ss": 204,
+    "trojan": 71,
+    "vless": 499,
+    "vmess": 1044
   },
   "host_types": {
-    "IP": 805,
-    "域名": 1114
+    "IP": 800,
+    "域名": 1123
   },
   "samples": [
     {
       "protocol": "hy2",
-      "host": "129.225.181.46"
+      "host": "8.211.175.236"
+    },
+    {
+      "protocol": "hy2",
+      "host": "8.211.175.236"
     },
     {
       "protocol": "hy2",
@@ -41,11 +45,7 @@
     },
     {
       "protocol": "hy2",
-      "host": "132.226.226.189"
-    },
-    {
-      "protocol": "ss",
-      "host": "151.247.44.9"
+      "host": "8.211.175.236"
     }
   ],
   "note": "本版本只统计，不筛选、不删除节点。"
