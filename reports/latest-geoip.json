@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1949,
-  "unique_cached_ips": 3216,
-  "requests_used_today_utc": 394,
+  "unique_cached_ips": 3217,
+  "requests_used_today_utc": 1,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -6377,14 +6377,14 @@
       "index": 575,
       "host": "us-lax-01.822997.xyz",
       "ips": [
-        "104.224.153.188"
+        "34.213.183.94"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Los Angeles"
+          "city": "Boardman"
         }
       ]
     },
@@ -15286,10 +15286,10 @@
       "index": 1426,
       "host": "proxy.csctvawtfagent.com",
       "ips": [
-        "172.67.155.224",
         "104.21.13.111",
-        "2606:4700:3035::ac43:9be0",
-        "2606:4700:3036::6815:d6f"
+        "172.67.155.224",
+        "2606:4700:3036::6815:d6f",
+        "2606:4700:3035::ac43:9be0"
       ],
       "region": "OTHER",
       "geoip": [
