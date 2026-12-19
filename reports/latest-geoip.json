@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1994,
-  "unique_cached_ips": 3623,
-  "requests_used_today_utc": 407,
+  "unique_cached_ips": 3634,
+  "requests_used_today_utc": 11,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -14,9 +14,9 @@
     "JP": 76,
     "TW": 11,
     "KR": 13,
-    "SG": 85,
+    "SG": 84,
     "OTHER": 870,
-    "UNKNOWN": 939
+    "UNKNOWN": 940
   },
   "results": [
     {
@@ -7576,40 +7576,40 @@
       "index": 656,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.227.65.33",
-        "13.227.65.121",
-        "13.227.65.73",
-        "13.227.65.57",
-        "2600:9000:2202:be00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:8400:4:b6e5:55c0:93a1",
-        "2600:9000:2202:6800:4:b6e5:55c0:93a1",
-        "2600:9000:2202:6600:4:b6e5:55c0:93a1",
-        "2600:9000:2202:e000:4:b6e5:55c0:93a1",
-        "2600:9000:2202:b000:4:b6e5:55c0:93a1",
-        "2600:9000:2202:c00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:3000:4:b6e5:55c0:93a1"
+        "52.85.132.44",
+        "52.85.132.10",
+        "52.85.132.94",
+        "52.85.132.84",
+        "2600:9000:2073:e000:4:b6e5:55c0:93a1",
+        "2600:9000:2073:1200:4:b6e5:55c0:93a1",
+        "2600:9000:2073:1000:4:b6e5:55c0:93a1",
+        "2600:9000:2073:4a00:4:b6e5:55c0:93a1",
+        "2600:9000:2073:600:4:b6e5:55c0:93a1",
+        "2600:9000:2073:4200:4:b6e5:55c0:93a1",
+        "2600:9000:2073:5400:4:b6e5:55c0:93a1",
+        "2600:9000:2073:de00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
@@ -13101,40 +13101,40 @@
       "index": 1117,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.227.65.33",
-        "13.227.65.121",
-        "13.227.65.73",
-        "13.227.65.57",
-        "2600:9000:2202:be00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:8400:4:b6e5:55c0:93a1",
-        "2600:9000:2202:6800:4:b6e5:55c0:93a1",
-        "2600:9000:2202:6600:4:b6e5:55c0:93a1",
-        "2600:9000:2202:e000:4:b6e5:55c0:93a1",
-        "2600:9000:2202:b000:4:b6e5:55c0:93a1",
-        "2600:9000:2202:c00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:3000:4:b6e5:55c0:93a1"
+        "52.85.132.44",
+        "52.85.132.10",
+        "52.85.132.94",
+        "52.85.132.84",
+        "2600:9000:2073:e000:4:b6e5:55c0:93a1",
+        "2600:9000:2073:1200:4:b6e5:55c0:93a1",
+        "2600:9000:2073:1000:4:b6e5:55c0:93a1",
+        "2600:9000:2073:4a00:4:b6e5:55c0:93a1",
+        "2600:9000:2073:600:4:b6e5:55c0:93a1",
+        "2600:9000:2073:4200:4:b6e5:55c0:93a1",
+        "2600:9000:2073:5400:4:b6e5:55c0:93a1",
+        "2600:9000:2073:de00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
@@ -18154,7 +18154,7 @@
       "index": 1570,
       "host": "pqhinet.lajichang.xyz",
       "ips": [
-        "36.232.36.74"
+        "36.232.0.41"
       ],
       "region": "TW",
       "geoip": [
@@ -18184,7 +18184,7 @@
       "index": 1572,
       "host": "pqhinet.lajichang.xyz",
       "ips": [
-        "36.232.36.74"
+        "36.232.0.41"
       ],
       "region": "TW",
       "geoip": [
@@ -18469,10 +18469,10 @@
       "index": 1591,
       "host": "amveso5ye.szf-1ebtukit4v5o-node.552213.xyz",
       "ips": [
-        "54.46.31.233",
-        "95.40.62.177"
+        "18.162.51.92",
+        "18.181.180.67"
       ],
-      "region": "OTHER",
+      "region": "UNKNOWN",
       "geoip": [
         {
           "country": "Hong Kong",
@@ -18480,9 +18480,9 @@
           "city": "Hong Kong"
         },
         {
-          "country": "Hong Kong",
-          "country_code": "HK",
-          "city": "Hong Kong"
+          "country": "Japan",
+          "country_code": "JP",
+          "city": "Tokyo"
         }
       ]
     },
@@ -19045,40 +19045,40 @@
       "index": 1629,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.227.65.33",
-        "13.227.65.121",
-        "13.227.65.73",
-        "13.227.65.57",
-        "2600:9000:2202:be00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:8400:4:b6e5:55c0:93a1",
-        "2600:9000:2202:6800:4:b6e5:55c0:93a1",
-        "2600:9000:2202:6600:4:b6e5:55c0:93a1",
-        "2600:9000:2202:e000:4:b6e5:55c0:93a1",
-        "2600:9000:2202:b000:4:b6e5:55c0:93a1",
-        "2600:9000:2202:c00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:3000:4:b6e5:55c0:93a1"
+        "52.85.132.44",
+        "52.85.132.10",
+        "52.85.132.94",
+        "52.85.132.84",
+        "2600:9000:2073:e000:4:b6e5:55c0:93a1",
+        "2600:9000:2073:1200:4:b6e5:55c0:93a1",
+        "2600:9000:2073:1000:4:b6e5:55c0:93a1",
+        "2600:9000:2073:4a00:4:b6e5:55c0:93a1",
+        "2600:9000:2073:600:4:b6e5:55c0:93a1",
+        "2600:9000:2073:4200:4:b6e5:55c0:93a1",
+        "2600:9000:2073:5400:4:b6e5:55c0:93a1",
+        "2600:9000:2073:de00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
@@ -19171,40 +19171,40 @@
       "index": 1633,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.227.65.33",
-        "13.227.65.121",
-        "13.227.65.73",
-        "13.227.65.57",
-        "2600:9000:2202:be00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:8400:4:b6e5:55c0:93a1",
-        "2600:9000:2202:6800:4:b6e5:55c0:93a1",
-        "2600:9000:2202:6600:4:b6e5:55c0:93a1",
-        "2600:9000:2202:e000:4:b6e5:55c0:93a1",
-        "2600:9000:2202:b000:4:b6e5:55c0:93a1",
-        "2600:9000:2202:c00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:3000:4:b6e5:55c0:93a1"
+        "52.85.132.44",
+        "52.85.132.10",
+        "52.85.132.94",
+        "52.85.132.84",
+        "2600:9000:2073:e000:4:b6e5:55c0:93a1",
+        "2600:9000:2073:1200:4:b6e5:55c0:93a1",
+        "2600:9000:2073:1000:4:b6e5:55c0:93a1",
+        "2600:9000:2073:4a00:4:b6e5:55c0:93a1",
+        "2600:9000:2073:600:4:b6e5:55c0:93a1",
+        "2600:9000:2073:4200:4:b6e5:55c0:93a1",
+        "2600:9000:2073:5400:4:b6e5:55c0:93a1",
+        "2600:9000:2073:de00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
@@ -19357,14 +19357,14 @@
       "index": 1641,
       "host": "my001.dw.sh-cloudflare.sbs",
       "ips": [
-        "13.212.152.53"
+        "43.198.205.210"
       ],
-      "region": "SG",
+      "region": "OTHER",
       "geoip": [
         {
-          "country": "Singapore",
-          "country_code": "SG",
-          "city": "Singapore"
+          "country": "Hong Kong",
+          "country_code": "HK",
+          "city": "Hong Kong"
         }
       ]
     },
@@ -19417,40 +19417,40 @@
       "index": 1645,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.227.65.33",
-        "13.227.65.121",
-        "13.227.65.73",
-        "13.227.65.57",
-        "2600:9000:2202:be00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:8400:4:b6e5:55c0:93a1",
-        "2600:9000:2202:6800:4:b6e5:55c0:93a1",
-        "2600:9000:2202:6600:4:b6e5:55c0:93a1",
-        "2600:9000:2202:e000:4:b6e5:55c0:93a1",
-        "2600:9000:2202:b000:4:b6e5:55c0:93a1",
-        "2600:9000:2202:c00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:3000:4:b6e5:55c0:93a1"
+        "52.85.132.44",
+        "52.85.132.10",
+        "52.85.132.94",
+        "52.85.132.84",
+        "2600:9000:2073:e000:4:b6e5:55c0:93a1",
+        "2600:9000:2073:1200:4:b6e5:55c0:93a1",
+        "2600:9000:2073:1000:4:b6e5:55c0:93a1",
+        "2600:9000:2073:4a00:4:b6e5:55c0:93a1",
+        "2600:9000:2073:600:4:b6e5:55c0:93a1",
+        "2600:9000:2073:4200:4:b6e5:55c0:93a1",
+        "2600:9000:2073:5400:4:b6e5:55c0:93a1",
+        "2600:9000:2073:de00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Phoenix"
         },
         {
           "country": "United States",

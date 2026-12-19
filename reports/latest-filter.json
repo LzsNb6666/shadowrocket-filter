@@ -7,8 +7,8 @@
     "JP": 76,
     "TW": 11,
     "KR": 13,
-    "SG": 85,
-    "UNKNOWN": 939
+    "SG": 84,
+    "UNKNOWN": 940
   },
   "format": "Base64",
   "unknown_nodes_kept": true
