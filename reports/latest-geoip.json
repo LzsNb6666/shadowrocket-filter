@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1994,
-  "unique_cached_ips": 3962,
-  "requests_used_today_utc": 127,
+  "unique_cached_ips": 3966,
+  "requests_used_today_utc": 4,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -4547,40 +4547,40 @@
       "index": 373,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "99.86.77.16",
-        "99.86.77.14",
-        "99.86.77.80",
-        "99.86.77.60",
-        "2600:9000:2137:6400:4:b6e5:55c0:93a1",
-        "2600:9000:2137:ca00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:be00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:2e00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:d200:4:b6e5:55c0:93a1",
-        "2600:9000:2137:da00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:fa00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:6000:4:b6e5:55c0:93a1"
+        "13.225.61.29",
+        "13.225.61.63",
+        "13.225.61.121",
+        "13.225.61.59",
+        "2600:9000:21da:f600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:1600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:8e00:4:b6e5:55c0:93a1",
+        "2600:9000:21da:6a00:4:b6e5:55c0:93a1",
+        "2600:9000:21da:4200:4:b6e5:55c0:93a1",
+        "2600:9000:21da:5600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:3800:4:b6e5:55c0:93a1",
+        "2600:9000:21da:9800:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
@@ -5108,40 +5108,40 @@
       "index": 406,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "99.86.77.16",
-        "99.86.77.14",
-        "99.86.77.80",
-        "99.86.77.60",
-        "2600:9000:2137:6400:4:b6e5:55c0:93a1",
-        "2600:9000:2137:ca00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:be00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:2e00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:d200:4:b6e5:55c0:93a1",
-        "2600:9000:2137:da00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:fa00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:6000:4:b6e5:55c0:93a1"
+        "13.225.61.29",
+        "13.225.61.63",
+        "13.225.61.121",
+        "13.225.61.59",
+        "2600:9000:21da:f600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:1600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:8e00:4:b6e5:55c0:93a1",
+        "2600:9000:21da:6a00:4:b6e5:55c0:93a1",
+        "2600:9000:21da:4200:4:b6e5:55c0:93a1",
+        "2600:9000:21da:5600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:3800:4:b6e5:55c0:93a1",
+        "2600:9000:21da:9800:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
@@ -7064,40 +7064,40 @@
       "index": 532,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "99.86.77.16",
-        "99.86.77.14",
-        "99.86.77.80",
-        "99.86.77.60",
-        "2600:9000:2137:6400:4:b6e5:55c0:93a1",
-        "2600:9000:2137:ca00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:be00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:2e00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:d200:4:b6e5:55c0:93a1",
-        "2600:9000:2137:da00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:fa00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:6000:4:b6e5:55c0:93a1"
+        "13.225.61.29",
+        "13.225.61.63",
+        "13.225.61.121",
+        "13.225.61.59",
+        "2600:9000:21da:f600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:1600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:8e00:4:b6e5:55c0:93a1",
+        "2600:9000:21da:6a00:4:b6e5:55c0:93a1",
+        "2600:9000:21da:4200:4:b6e5:55c0:93a1",
+        "2600:9000:21da:5600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:3800:4:b6e5:55c0:93a1",
+        "2600:9000:21da:9800:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
@@ -19785,40 +19785,40 @@
       "index": 1717,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "99.86.77.16",
-        "99.86.77.14",
-        "99.86.77.80",
-        "99.86.77.60",
-        "2600:9000:2137:6400:4:b6e5:55c0:93a1",
-        "2600:9000:2137:ca00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:be00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:2e00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:d200:4:b6e5:55c0:93a1",
-        "2600:9000:2137:da00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:fa00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:6000:4:b6e5:55c0:93a1"
+        "13.225.61.29",
+        "13.225.61.63",
+        "13.225.61.121",
+        "13.225.61.59",
+        "2600:9000:21da:f600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:1600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:8e00:4:b6e5:55c0:93a1",
+        "2600:9000:21da:6a00:4:b6e5:55c0:93a1",
+        "2600:9000:21da:4200:4:b6e5:55c0:93a1",
+        "2600:9000:21da:5600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:3800:4:b6e5:55c0:93a1",
+        "2600:9000:21da:9800:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
@@ -20226,40 +20226,40 @@
       "index": 1742,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "99.86.77.16",
-        "99.86.77.14",
-        "99.86.77.80",
-        "99.86.77.60",
-        "2600:9000:2137:6400:4:b6e5:55c0:93a1",
-        "2600:9000:2137:ca00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:be00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:2e00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:d200:4:b6e5:55c0:93a1",
-        "2600:9000:2137:da00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:fa00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:6000:4:b6e5:55c0:93a1"
+        "13.225.61.29",
+        "13.225.61.63",
+        "13.225.61.121",
+        "13.225.61.59",
+        "2600:9000:21da:f600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:1600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:8e00:4:b6e5:55c0:93a1",
+        "2600:9000:21da:6a00:4:b6e5:55c0:93a1",
+        "2600:9000:21da:4200:4:b6e5:55c0:93a1",
+        "2600:9000:21da:5600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:3800:4:b6e5:55c0:93a1",
+        "2600:9000:21da:9800:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Dallas"
         },
         {
           "country": "United States",
