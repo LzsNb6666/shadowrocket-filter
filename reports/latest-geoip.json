@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1994,
-  "unique_cached_ips": 4044,
-  "requests_used_today_utc": 82,
+  "unique_cached_ips": 4047,
+  "requests_used_today_utc": 3,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -5072,40 +5072,40 @@
       "index": 424,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.227.65.73",
-        "13.227.65.121",
-        "13.227.65.33",
-        "13.227.65.57",
-        "2600:9000:2202:f600:4:b6e5:55c0:93a1",
-        "2600:9000:2202:9c00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:3a00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:4800:4:b6e5:55c0:93a1",
-        "2600:9000:2202:a600:4:b6e5:55c0:93a1",
-        "2600:9000:2202:200:4:b6e5:55c0:93a1",
-        "2600:9000:2202:b800:4:b6e5:55c0:93a1",
-        "2600:9000:2202:4200:4:b6e5:55c0:93a1"
+        "99.86.77.14",
+        "99.86.77.60",
+        "99.86.77.16",
+        "99.86.77.80",
+        "2600:9000:2137:ca00:4:b6e5:55c0:93a1",
+        "2600:9000:2137:7600:4:b6e5:55c0:93a1",
+        "2600:9000:2137:f800:4:b6e5:55c0:93a1",
+        "2600:9000:2137:f000:4:b6e5:55c0:93a1",
+        "2600:9000:2137:9600:4:b6e5:55c0:93a1",
+        "2600:9000:2137:7c00:4:b6e5:55c0:93a1",
+        "2600:9000:2137:4e00:4:b6e5:55c0:93a1",
+        "2600:9000:2137:d200:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
@@ -6218,40 +6218,40 @@
       "index": 496,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.227.65.73",
-        "13.227.65.121",
-        "13.227.65.33",
-        "13.227.65.57",
-        "2600:9000:2202:f600:4:b6e5:55c0:93a1",
-        "2600:9000:2202:9c00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:3a00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:4800:4:b6e5:55c0:93a1",
-        "2600:9000:2202:a600:4:b6e5:55c0:93a1",
-        "2600:9000:2202:200:4:b6e5:55c0:93a1",
-        "2600:9000:2202:b800:4:b6e5:55c0:93a1",
-        "2600:9000:2202:4200:4:b6e5:55c0:93a1"
+        "99.86.77.14",
+        "99.86.77.60",
+        "99.86.77.16",
+        "99.86.77.80",
+        "2600:9000:2137:ca00:4:b6e5:55c0:93a1",
+        "2600:9000:2137:7600:4:b6e5:55c0:93a1",
+        "2600:9000:2137:f800:4:b6e5:55c0:93a1",
+        "2600:9000:2137:f000:4:b6e5:55c0:93a1",
+        "2600:9000:2137:9600:4:b6e5:55c0:93a1",
+        "2600:9000:2137:7c00:4:b6e5:55c0:93a1",
+        "2600:9000:2137:4e00:4:b6e5:55c0:93a1",
+        "2600:9000:2137:d200:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
@@ -12646,40 +12646,40 @@
       "index": 1102,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.227.65.73",
-        "13.227.65.121",
-        "13.227.65.33",
-        "13.227.65.57",
-        "2600:9000:2202:f600:4:b6e5:55c0:93a1",
-        "2600:9000:2202:9c00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:3a00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:4800:4:b6e5:55c0:93a1",
-        "2600:9000:2202:a600:4:b6e5:55c0:93a1",
-        "2600:9000:2202:200:4:b6e5:55c0:93a1",
-        "2600:9000:2202:b800:4:b6e5:55c0:93a1",
-        "2600:9000:2202:4200:4:b6e5:55c0:93a1"
+        "99.86.77.14",
+        "99.86.77.60",
+        "99.86.77.16",
+        "99.86.77.80",
+        "2600:9000:2137:ca00:4:b6e5:55c0:93a1",
+        "2600:9000:2137:7600:4:b6e5:55c0:93a1",
+        "2600:9000:2137:f800:4:b6e5:55c0:93a1",
+        "2600:9000:2137:f000:4:b6e5:55c0:93a1",
+        "2600:9000:2137:9600:4:b6e5:55c0:93a1",
+        "2600:9000:2137:7c00:4:b6e5:55c0:93a1",
+        "2600:9000:2137:4e00:4:b6e5:55c0:93a1",
+        "2600:9000:2137:d200:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
