@@ -1,23 +1,35 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
-  "raw_size_bytes": 616944,
-  "decoded_lines": 1994,
-  "node_count": 1994,
+  "raw_size_bytes": 622664,
+  "decoded_lines": 1996,
+  "node_count": 1996,
   "protocols": {
-    "hy2": 60,
-    "ss": 301,
-    "trojan": 20,
-    "vless": 780,
-    "vmess": 833
+    "hy2": 53,
+    "ss": 296,
+    "trojan": 22,
+    "vless": 724,
+    "vmess": 901
   },
   "host_types": {
-    "IP": 1146,
-    "域名": 848
+    "IP": 1075,
+    "域名": 921
   },
   "samples": [
     {
       "protocol": "hy2",
-      "host": "8.211.175.236"
+      "host": "185.184.223.135"
+    },
+    {
+      "protocol": "hy2",
+      "host": "129.225.181.46"
+    },
+    {
+      "protocol": "hy2",
+      "host": "129.225.181.46"
+    },
+    {
+      "protocol": "hy2",
+      "host": "185.184.223.135"
     },
     {
       "protocol": "hy2",
@@ -33,19 +45,7 @@
     },
     {
       "protocol": "hy2",
-      "host": "129.225.181.46"
-    },
-    {
-      "protocol": "hy2",
-      "host": "129.225.181.46"
-    },
-    {
-      "protocol": "hy2",
-      "host": "129.225.181.46"
-    },
-    {
-      "protocol": "hy2",
-      "host": "129.225.181.46"
+      "host": "185.184.223.135"
     }
   ],
   "note": "本版本只统计，不筛选、不删除节点。"
