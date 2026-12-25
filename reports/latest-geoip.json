@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1994,
-  "unique_cached_ips": 4361,
-  "requests_used_today_utc": 84,
+  "unique_cached_ips": 4364,
+  "requests_used_today_utc": 3,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -15,8 +15,8 @@
     "TW": 11,
     "KR": 15,
     "SG": 86,
-    "OTHER": 827,
-    "UNKNOWN": 975
+    "OTHER": 821,
+    "UNKNOWN": 981
   },
   "results": [
     {
@@ -4754,17 +4754,9 @@
     {
       "index": 405,
       "host": "glad-mallard.otter826.click",
-      "ips": [
-        "87.121.33.113"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Australia",
-          "country_code": "AU",
-          "city": "Sydney"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 406,
@@ -5550,40 +5542,40 @@
       "index": 458,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "18.161.6.3",
-        "18.161.6.64",
-        "18.161.6.10",
-        "18.161.6.42",
-        "2600:9000:2475:da00:4:b6e5:55c0:93a1",
-        "2600:9000:2475:e000:4:b6e5:55c0:93a1",
-        "2600:9000:2475:5600:4:b6e5:55c0:93a1",
-        "2600:9000:2475:6800:4:b6e5:55c0:93a1",
-        "2600:9000:2475:f000:4:b6e5:55c0:93a1",
-        "2600:9000:2475:ba00:4:b6e5:55c0:93a1",
-        "2600:9000:2475:8e00:4:b6e5:55c0:93a1",
-        "2600:9000:2475:6600:4:b6e5:55c0:93a1"
+        "13.227.65.121",
+        "13.227.65.73",
+        "13.227.65.33",
+        "13.227.65.57",
+        "2600:9000:2202:9200:4:b6e5:55c0:93a1",
+        "2600:9000:2202:9000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:9400:4:b6e5:55c0:93a1",
+        "2600:9000:2202:1000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:2000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:3c00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:4200:4:b6e5:55c0:93a1",
+        "2600:9000:2202:e00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Portland"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Portland"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Portland"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Portland"
+          "city": "Washington"
         },
         {
           "country": "United States",
@@ -6021,40 +6013,40 @@
       "index": 485,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "18.161.6.3",
-        "18.161.6.64",
-        "18.161.6.10",
-        "18.161.6.42",
-        "2600:9000:2475:da00:4:b6e5:55c0:93a1",
-        "2600:9000:2475:e000:4:b6e5:55c0:93a1",
-        "2600:9000:2475:5600:4:b6e5:55c0:93a1",
-        "2600:9000:2475:6800:4:b6e5:55c0:93a1",
-        "2600:9000:2475:f000:4:b6e5:55c0:93a1",
-        "2600:9000:2475:ba00:4:b6e5:55c0:93a1",
-        "2600:9000:2475:8e00:4:b6e5:55c0:93a1",
-        "2600:9000:2475:6600:4:b6e5:55c0:93a1"
+        "13.227.65.121",
+        "13.227.65.73",
+        "13.227.65.33",
+        "13.227.65.57",
+        "2600:9000:2202:9200:4:b6e5:55c0:93a1",
+        "2600:9000:2202:9000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:9400:4:b6e5:55c0:93a1",
+        "2600:9000:2202:1000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:2000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:3c00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:4200:4:b6e5:55c0:93a1",
+        "2600:9000:2202:e00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Portland"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Portland"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Portland"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Portland"
+          "city": "Washington"
         },
         {
           "country": "United States",
@@ -12769,17 +12761,9 @@
     {
       "index": 1122,
       "host": "peaceful-lamprey.otter826.click",
-      "ips": [
-        "185.14.47.138"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Hong Kong",
-          "country_code": "HK",
-          "city": "Hong Kong"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 1123,
@@ -12814,32 +12798,16 @@
     {
       "index": 1125,
       "host": "peaceful-lamprey.otter826.click",
-      "ips": [
-        "185.14.47.138"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Hong Kong",
-          "country_code": "HK",
-          "city": "Hong Kong"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 1126,
       "host": "liked-doe.otter826.click",
-      "ips": [
-        "87.121.33.34"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Australia",
-          "country_code": "AU",
-          "city": "Sydney"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 1127,
@@ -12851,17 +12819,9 @@
     {
       "index": 1128,
       "host": "liked-doe.otter826.click",
-      "ips": [
-        "87.121.33.34"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Australia",
-          "country_code": "AU",
-          "city": "Sydney"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 1129,
@@ -12881,17 +12841,9 @@
     {
       "index": 1130,
       "host": "glad-mallard.otter826.click",
-      "ips": [
-        "87.121.33.113"
-      ],
-      "region": "OTHER",
-      "geoip": [
-        {
-          "country": "Australia",
-          "country_code": "AU",
-          "city": "Sydney"
-        }
-      ]
+      "ips": [],
+      "region": "UNKNOWN",
+      "geoip": []
     },
     {
       "index": 1131,
