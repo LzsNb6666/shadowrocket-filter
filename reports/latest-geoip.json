@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1996,
-  "unique_cached_ips": 4708,
-  "requests_used_today_utc": 142,
+  "unique_cached_ips": 4711,
+  "requests_used_today_utc": 3,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -8564,40 +8564,40 @@
       "index": 684,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.249.74.88",
-        "13.249.74.98",
-        "13.249.74.69",
-        "13.249.74.66",
-        "2600:9000:211f:5600:4:b6e5:55c0:93a1",
-        "2600:9000:211f:1c00:4:b6e5:55c0:93a1",
-        "2600:9000:211f:6c00:4:b6e5:55c0:93a1",
-        "2600:9000:211f:9a00:4:b6e5:55c0:93a1",
-        "2600:9000:211f:1000:4:b6e5:55c0:93a1",
-        "2600:9000:211f:ee00:4:b6e5:55c0:93a1",
-        "2600:9000:211f:b600:4:b6e5:55c0:93a1",
-        "2600:9000:211f:4400:4:b6e5:55c0:93a1"
+        "18.161.6.3",
+        "18.161.6.64",
+        "18.161.6.10",
+        "18.161.6.42",
+        "2600:9000:2475:3200:4:b6e5:55c0:93a1",
+        "2600:9000:2475:8000:4:b6e5:55c0:93a1",
+        "2600:9000:2475:6200:4:b6e5:55c0:93a1",
+        "2600:9000:2475:c00:4:b6e5:55c0:93a1",
+        "2600:9000:2475:5e00:4:b6e5:55c0:93a1",
+        "2600:9000:2475:c400:4:b6e5:55c0:93a1",
+        "2600:9000:2475:de00:4:b6e5:55c0:93a1",
+        "2600:9000:2475:ee00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "San Francisco"
+          "city": "Portland"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "San Francisco"
+          "city": "Portland"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "San Francisco"
+          "city": "Portland"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "San Francisco"
+          "city": "Portland"
         },
         {
           "country": "United States",
@@ -18181,40 +18181,40 @@
       "index": 1559,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.249.74.88",
-        "13.249.74.98",
-        "13.249.74.69",
-        "13.249.74.66",
-        "2600:9000:211f:5600:4:b6e5:55c0:93a1",
-        "2600:9000:211f:1c00:4:b6e5:55c0:93a1",
-        "2600:9000:211f:6c00:4:b6e5:55c0:93a1",
-        "2600:9000:211f:9a00:4:b6e5:55c0:93a1",
-        "2600:9000:211f:1000:4:b6e5:55c0:93a1",
-        "2600:9000:211f:ee00:4:b6e5:55c0:93a1",
-        "2600:9000:211f:b600:4:b6e5:55c0:93a1",
-        "2600:9000:211f:4400:4:b6e5:55c0:93a1"
+        "18.161.6.3",
+        "18.161.6.64",
+        "18.161.6.10",
+        "18.161.6.42",
+        "2600:9000:2475:3200:4:b6e5:55c0:93a1",
+        "2600:9000:2475:8000:4:b6e5:55c0:93a1",
+        "2600:9000:2475:6200:4:b6e5:55c0:93a1",
+        "2600:9000:2475:c00:4:b6e5:55c0:93a1",
+        "2600:9000:2475:5e00:4:b6e5:55c0:93a1",
+        "2600:9000:2475:c400:4:b6e5:55c0:93a1",
+        "2600:9000:2475:de00:4:b6e5:55c0:93a1",
+        "2600:9000:2475:ee00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "San Francisco"
+          "city": "Portland"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "San Francisco"
+          "city": "Portland"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "San Francisco"
+          "city": "Portland"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "San Francisco"
+          "city": "Portland"
         },
         {
           "country": "United States",
