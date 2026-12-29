@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1995,
-  "unique_cached_ips": 4812,
-  "requests_used_today_utc": 54,
+  "unique_cached_ips": 4816,
+  "requests_used_today_utc": 58,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -17919,8 +17919,8 @@
       "index": 1559,
       "host": "www.shopify.com",
       "ips": [
-        "172.64.145.93",
-        "104.18.42.163"
+        "104.18.42.163",
+        "172.64.145.93"
       ],
       "region": "OTHER",
       "geoip": [
@@ -17955,8 +17955,8 @@
       "index": 1561,
       "host": "www.hltv.org",
       "ips": [
-        "104.18.41.212",
-        "172.64.146.44"
+        "172.64.146.44",
+        "104.18.41.212"
       ],
       "region": "OTHER",
       "geoip": [
@@ -17978,8 +17978,8 @@
       "ips": [
         "104.17.135.117",
         "104.17.134.117",
-        "2606:4700::6811:8675",
-        "2606:4700::6811:8775"
+        "2606:4700::6811:8775",
+        "2606:4700::6811:8675"
       ],
       "region": "OTHER",
       "geoip": [
@@ -18024,40 +18024,40 @@
       "index": 1564,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "18.238.217.48",
-        "18.238.217.32",
-        "18.238.217.109",
-        "18.238.217.53",
-        "2600:9000:2781:8600:4:b6e5:55c0:93a1",
-        "2600:9000:2781:5200:4:b6e5:55c0:93a1",
-        "2600:9000:2781:e00:4:b6e5:55c0:93a1",
-        "2600:9000:2781:8200:4:b6e5:55c0:93a1",
-        "2600:9000:2781:d200:4:b6e5:55c0:93a1",
-        "2600:9000:2781:7600:4:b6e5:55c0:93a1",
-        "2600:9000:2781:e800:4:b6e5:55c0:93a1",
-        "2600:9000:2781:9400:4:b6e5:55c0:93a1"
+        "13.227.65.73",
+        "13.227.65.57",
+        "13.227.65.33",
+        "13.227.65.121",
+        "2600:9000:2202:1800:4:b6e5:55c0:93a1",
+        "2600:9000:2202:e600:4:b6e5:55c0:93a1",
+        "2600:9000:2202:5000:4:b6e5:55c0:93a1",
+        "2600:9000:2202:e00:4:b6e5:55c0:93a1",
+        "2600:9000:2202:2600:4:b6e5:55c0:93a1",
+        "2600:9000:2202:e400:4:b6e5:55c0:93a1",
+        "2600:9000:2202:3200:4:b6e5:55c0:93a1",
+        "2600:9000:2202:c400:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Seattle"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Seattle"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Seattle"
+          "city": "Washington"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Seattle"
+          "city": "Washington"
         },
         {
           "country": "United States",
