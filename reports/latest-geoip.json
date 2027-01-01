@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1995,
-  "unique_cached_ips": 4843,
-  "requests_used_today_utc": 2,
+  "unique_cached_ips": 4847,
+  "requests_used_today_utc": 6,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -17976,10 +17976,10 @@
       "index": 1562,
       "host": "www.npmjs.com",
       "ips": [
-        "104.17.135.117",
         "104.17.134.117",
-        "2606:4700::6811:8775",
-        "2606:4700::6811:8675"
+        "104.17.135.117",
+        "2606:4700::6811:8675",
+        "2606:4700::6811:8775"
       ],
       "region": "OTHER",
       "geoip": [
@@ -18024,40 +18024,40 @@
       "index": 1564,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "13.227.65.57",
-        "13.227.65.121",
-        "13.227.65.33",
-        "13.227.65.73",
-        "2600:9000:2202:fa00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:1200:4:b6e5:55c0:93a1",
-        "2600:9000:2202:ee00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:2400:4:b6e5:55c0:93a1",
-        "2600:9000:2202:800:4:b6e5:55c0:93a1",
-        "2600:9000:2202:d400:4:b6e5:55c0:93a1",
-        "2600:9000:2202:2c00:4:b6e5:55c0:93a1",
-        "2600:9000:2202:5e00:4:b6e5:55c0:93a1"
+        "99.86.77.80",
+        "99.86.77.60",
+        "99.86.77.14",
+        "99.86.77.16",
+        "2600:9000:2137:7200:4:b6e5:55c0:93a1",
+        "2600:9000:2137:8800:4:b6e5:55c0:93a1",
+        "2600:9000:2137:7c00:4:b6e5:55c0:93a1",
+        "2600:9000:2137:9200:4:b6e5:55c0:93a1",
+        "2600:9000:2137:1000:4:b6e5:55c0:93a1",
+        "2600:9000:2137:7a00:4:b6e5:55c0:93a1",
+        "2600:9000:2137:6200:4:b6e5:55c0:93a1",
+        "2600:9000:2137:f600:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Washington"
+          "city": "Chicago"
         },
         {
           "country": "United States",
