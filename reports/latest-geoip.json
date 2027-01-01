@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1995,
-  "unique_cached_ips": 4847,
-  "requests_used_today_utc": 6,
+  "unique_cached_ips": 4851,
+  "requests_used_today_utc": 10,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -17978,8 +17978,8 @@
       "ips": [
         "104.17.134.117",
         "104.17.135.117",
-        "2606:4700::6811:8675",
-        "2606:4700::6811:8775"
+        "2606:4700::6811:8775",
+        "2606:4700::6811:8675"
       ],
       "region": "OTHER",
       "geoip": [
@@ -18024,40 +18024,40 @@
       "index": 1564,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "99.86.77.80",
-        "99.86.77.60",
-        "99.86.77.14",
-        "99.86.77.16",
-        "2600:9000:2137:7200:4:b6e5:55c0:93a1",
-        "2600:9000:2137:8800:4:b6e5:55c0:93a1",
-        "2600:9000:2137:7c00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:9200:4:b6e5:55c0:93a1",
-        "2600:9000:2137:1000:4:b6e5:55c0:93a1",
-        "2600:9000:2137:7a00:4:b6e5:55c0:93a1",
-        "2600:9000:2137:6200:4:b6e5:55c0:93a1",
-        "2600:9000:2137:f600:4:b6e5:55c0:93a1"
+        "18.161.6.10",
+        "18.161.6.64",
+        "18.161.6.3",
+        "18.161.6.42",
+        "2600:9000:2475:1600:4:b6e5:55c0:93a1",
+        "2600:9000:2475:d600:4:b6e5:55c0:93a1",
+        "2600:9000:2475:e000:4:b6e5:55c0:93a1",
+        "2600:9000:2475:9200:4:b6e5:55c0:93a1",
+        "2600:9000:2475:c00:4:b6e5:55c0:93a1",
+        "2600:9000:2475:5000:4:b6e5:55c0:93a1",
+        "2600:9000:2475:e00:4:b6e5:55c0:93a1",
+        "2600:9000:2475:b200:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Portland"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Portland"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Portland"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Chicago"
+          "city": "Portland"
         },
         {
           "country": "United States",
