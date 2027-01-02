@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/nodes/v2ray-base64.txt",
   "total_nodes": 1995,
-  "unique_cached_ips": 4851,
-  "requests_used_today_utc": 10,
+  "unique_cached_ips": 4856,
+  "requests_used_today_utc": 5,
   "daily_request_cap": 750,
   "allowed_regions": [
     "JP",
@@ -17853,8 +17853,8 @@
       "index": 1555,
       "host": "www.price.com.hk",
       "ips": [
-        "104.18.16.174",
-        "104.18.17.174"
+        "104.18.17.174",
+        "104.18.16.174"
       ],
       "region": "OTHER",
       "geoip": [
@@ -17919,8 +17919,8 @@
       "index": 1559,
       "host": "www.shopify.com",
       "ips": [
-        "104.18.42.163",
-        "172.64.145.93"
+        "172.64.145.93",
+        "104.18.42.163"
       ],
       "region": "OTHER",
       "geoip": [
@@ -17955,8 +17955,8 @@
       "index": 1561,
       "host": "www.hltv.org",
       "ips": [
-        "172.64.146.44",
-        "104.18.41.212"
+        "104.18.41.212",
+        "172.64.146.44"
       ],
       "region": "OTHER",
       "geoip": [
@@ -18024,40 +18024,40 @@
       "index": 1564,
       "host": "aisplay.ais.co.th",
       "ips": [
-        "18.161.6.10",
-        "18.161.6.64",
-        "18.161.6.3",
-        "18.161.6.42",
-        "2600:9000:2475:1600:4:b6e5:55c0:93a1",
-        "2600:9000:2475:d600:4:b6e5:55c0:93a1",
-        "2600:9000:2475:e000:4:b6e5:55c0:93a1",
-        "2600:9000:2475:9200:4:b6e5:55c0:93a1",
-        "2600:9000:2475:c00:4:b6e5:55c0:93a1",
-        "2600:9000:2475:5000:4:b6e5:55c0:93a1",
-        "2600:9000:2475:e00:4:b6e5:55c0:93a1",
-        "2600:9000:2475:b200:4:b6e5:55c0:93a1"
+        "13.225.61.59",
+        "13.225.61.121",
+        "13.225.61.63",
+        "13.225.61.29",
+        "2600:9000:21da:e200:4:b6e5:55c0:93a1",
+        "2600:9000:21da:c000:4:b6e5:55c0:93a1",
+        "2600:9000:21da:a600:4:b6e5:55c0:93a1",
+        "2600:9000:21da:d400:4:b6e5:55c0:93a1",
+        "2600:9000:21da:ec00:4:b6e5:55c0:93a1",
+        "2600:9000:21da:f800:4:b6e5:55c0:93a1",
+        "2600:9000:21da:1000:4:b6e5:55c0:93a1",
+        "2600:9000:21da:dc00:4:b6e5:55c0:93a1"
       ],
       "region": "OTHER",
       "geoip": [
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Portland"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Portland"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Portland"
+          "city": "Dallas"
         },
         {
           "country": "United States",
           "country_code": "US",
-          "city": "Portland"
+          "city": "Dallas"
         },
         {
           "country": "United States",
